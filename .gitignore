@@ -1,0 +1,24 @@
+# Node modules
+/node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other common build artifacts
+/dist/
+/build/
+*.bak
+*.tmp
+*~
